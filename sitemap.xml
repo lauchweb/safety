@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://safety.mu/</loc>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://safety.mu/services.html</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://safety.mu/industries.html</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://safety.mu/who-we-protect.html</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://safety.mu/monthly-packages.html</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://safety.mu/about.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://safety.mu/general-safety-information.html</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://safety.mu/contact.html</loc>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>
